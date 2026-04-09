@@ -7,7 +7,7 @@ LIBNAME=au.com.darkside.xserver
 # Version Info
 VER_CODE=31
 VER_NAME=1.31
-MIN_SDK=21
+MIN_SDK=10
 TARGET_SDK=29
 
 ## Java/Android Compiler Settings (defaults are valid for debian buster)
